@@ -1,0 +1,34 @@
+// Design a web page to manage employees detail information. this web-page will provide interface to:
+i.  ADD new employees to the employee database
+ii. Modify existing employees details using employee ID as input.
+iii.remove employeed from database.
+USE SERVLET TO MANAGE DYNAMIC  WEB CONTENT
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Management System</title>
+</head>
+<body>
+    <h2>Employee Management</h2>
+    <form action="EmployeeServlet" method="post">
+        <label>Employee ID:</label>
+        <input type="text" name="empId" required><br><br>
+
+        <label>Name:</label>
+        <input type="text" name="empName"><br><br>
+
+        <label>Department:</label>
+        <input type="text" name="empDept"><br><br>
+
+        <label>Salary:</label>
+        <input type="text" name="empSalary"><br><br>
+
+        <input type="radio" name="action" value="add" checked> Add Employee  
+        <input type="radio" name="action" value="update"> Update Employee  
+        <input type="radio" name="action" value="delete"> Delete Employee  
+        <br><br>
+
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>
